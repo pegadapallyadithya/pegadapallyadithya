@@ -35,7 +35,15 @@ I'm **Adithya Pegadapally**, a fresher **AI/ML Engineer from Hyderabad** who bui
 
 *Built from scratch, measured honestly. No tutorial copies.*
 
-### 🔍 System I — RAG-Powered Search Engine
+### 🛵 System I — Twiggy Genie
+
+[![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=twiggy-genie&bg_color=EEF2FF&title_color=4F46E5&text_color=1E1B4B&icon_color=06B6D4&border_color=818CF8)](https://github.com/pegadapallyadithya/twiggy-genie)
+
+A food-commerce system with a **Python API + remote MCP server (8 tools)**, guardrails and a Swiggy-style UI — evaluated at **40/40 on my eval set**. Built and submitted for AccioJob Round 2.
+
+**[▶ Live demo](https://twiggy-genie-nine-gamma.vercel.app)** · `Python` · `MCP Server` · `API` · `Guardrails` · `Evals`
+
+### 🔍 System II — RAG-Powered Search Engine
 
 [![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=rag-powered-search-engine&bg_color=EEF2FF&title_color=4F46E5&text_color=1E1B4B&icon_color=06B6D4&border_color=818CF8)](https://github.com/pegadapallyadithya/rag-powered-search-engine)
 
@@ -45,7 +53,7 @@ Ask questions about a PDF and get answers grounded in the retrieved content — 
 
 *Limitation: internal PoC / local demo — not deployed.*
 
-### ❓ System II — Quora Question Pairs: Duplicate Detection
+### ❓ System III — Quora Question Pairs: Duplicate Detection
 
 [![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=AI-Client-Project-4-Quora-Question-Pairs&bg_color=EEF2FF&title_color=4F46E5&text_color=1E1B4B&icon_color=06B6D4&border_color=818CF8)](https://github.com/pegadapallyadithya/AI-Client-Project-4-Quora-Question-Pairs)
 
@@ -53,7 +61,7 @@ NLP classifier that predicts whether two Quora questions are duplicates — **40
 
 `Python` · `NLP` · `Scikit-learn` · `GridSearchCV`
 
-### 📉 System III — No-Churn Telecom
+### 📉 System IV — No-Churn Telecom
 
 [![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=ML-Client-Project-No-Churn-Telecom&bg_color=EEF2FF&title_color=4F46E5&text_color=1E1B4B&icon_color=06B6D4&border_color=818CF8)](https://github.com/pegadapallyadithya/ML-Client-Project-No-Churn-Telecom)
 
