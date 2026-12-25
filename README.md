@@ -1,60 +1,45 @@
-# Hi, I'm Adithya 👋
+# Hi, I'm Adithya
 
-### Aspiring AI Engineer | Machine Learning | Deep Learning | NLP | Generative AI
+### AI Engineer | Python · Machine Learning · NLP · Generative AI / RAG
 
-I am an aspiring AI Engineer passionate about building intelligent applications using Machine Learning, Deep Learning, NLP, and Generative AI. I enjoy learning new technologies and building hands-on projects to strengthen my practical skills.
+AI Engineer based in Hyderabad, India, working with Python, machine learning, NLP, and Generative AI.
 
-## 🚀 What I'm Working On
+- 🎓 M.Tech in Computer Science, GITAM University (2025) — CGPA 8.14
+- 💼 AI/ML Intern at Rubixe (April–October 2026)
+- 📍 Hyderabad, India
 
-- 🤖 Building AI and Machine Learning projects
-- 📚 Learning Deep Learning, NLP, Generative AI, and Agentic AI
-- 🔍 Exploring RAG and LLM-based applications
-- 💻 Improving my Python and problem-solving skills
+## Skills
 
-## 🛠️ Skills & Technologies
+- **Programming & Data:** Python, SQL, Pandas, NumPy
+- **Machine Learning & AI:** Scikit-learn, TensorFlow, PyTorch, NLP, Generative AI, RAG
+- **GenAI & Tools:** LangChain, ChromaDB, Ollama, Llama 3, Streamlit, Git & GitHub
 
-**Programming & Data**
-- Python
-- SQL
-- Pandas
-- NumPy
+## Featured Projects
 
-**Machine Learning & AI**
-- Machine Learning
-- Deep Learning
-- NLP
-- Generative AI
-- RAG
+### 🔍 [RAG-Powered Search Engine](https://github.com/pegadapallyadithya/rag-powered-search-engine)
 
-**Tools & Frameworks**
-- Scikit-learn
-- Streamlit
-- Flask
-- ChromaDB
-- Ollama
-- Git & GitHub
+A Retrieval-Augmented Generation (RAG) application for searching PDF documents and generating answers grounded in the retrieved content. It uses PyPDF for document loading, text chunking, ChromaDB embeddings for retrieval, Llama 3 via Ollama for generation, and a Streamlit interface.
 
-## 🚀 Featured Projects
+**Tech:** Python, PyPDF, ChromaDB, Ollama, Llama 3, Streamlit
 
-### 🔍 RAG-Powered Search Engine
-An AI-powered application that searches PDF documents and generates relevant answers using a Retrieval-Augmented Generation pipeline.
+**Limitation:** This is an internal proof of concept / local demo and is not deployed.
 
-**Tech:** Python, Ollama, Llama 3, ChromaDB, Streamlit
+### ❓ [Quora Question Pairs — Duplicate Question Detection](https://github.com/pegadapallyadithya/AI-Client-Project-4-Quora-Question-Pairs)
 
-### 🌸 Iris Classification App
-A Machine Learning application for predicting Iris flower species.
+An NLP project that predicts whether two Quora questions are duplicates, using a hashing vectorizer and a logistic model on 404,290 question pairs.
 
-**Tech:** Python, Scikit-learn, Machine Learning
+**Test results (60,643 pairs):** 71.5% accuracy · F1 0.61 · ROC-AUC 0.77
 
-### 🎓 Student Management Flask API
-A REST API for managing student data.
+**Tech:** Python, NLP, Scikit-learn
 
-**Tech:** Python, Flask
+**Limitation:** Questions with the same meaning expressed in very different words can be difficult for the model to identify as duplicates.
 
-## 📚 Currently Learning
+## Certifications
 
-Machine Learning • Deep Learning • NLP • Generative AI • Agentic AI
+- NASSCOM — Gold (89)
+- IABAC
 
----
+## Contact
 
-⭐ **I am continuously learning, building projects, and improving my skills to become an AI Engineer.**
+- 📧 Email: pegadapallyadithya@gmail.com
+- 💼 LinkedIn and portfolio links are available on request / via my profile contact details.
