@@ -1,83 +1,83 @@
-<div align="center">
+---
 
-# Hi, I'm Adithya Pegadapally 👋
+## 🧠 About Me
 
-### AI Engineer | Python · Machine Learning · NLP · Generative AI / RAG
+> **I build practical AI systems with Python, machine learning and Generative AI — and I measure them honestly, limitations included.**
 
-📍 Hyderabad, India
+I'm **Adithya Pegadapally**, a fresher **AI/ML Engineer from Hyderabad** who builds RAG systems, NLP models and ML classifiers — mostly **fully local**, always with metrics I can defend in an interview.
 
-</div>
+- 🎓 **M.Tech in Computer Science**, GITAM University Hyderabad (2025) — CGPA **8.14**
+- 🎓 **B.Tech in Computer Science Engineering**, Malla Reddy Institute of Technology and Science (2023)
+- 🤖 **DataMites AI Engineer Program** — hands-on ML, deep learning and GenAI
+- 💼 **AI Engineer Intern at Rubixe.com** (Apr–Oct 2026) — built AI/ML proof-of-concept projects
+- 🔭 Currently sharpening **Python for AI engineering** and going deeper on LLMs, RAG and evaluation
+- 🌱 I list a skill here only once I can actually use it — no keyword stuffing, ever
+- 🎯 **Open to AI Engineer, Generative AI Engineer, ML Engineer and Data Scientist roles across India** — happy to relocate for the right team
+- ⚡ Fun fact: my portfolio is live. [Go see it →](https://adithya-ai-engineer-portfolio.vercel.app/)
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 Systems I Built
 
-> *"I build practical AI systems with Python, machine learning and Generative AI — and I measure them honestly, limitations included."*
+*Built from scratch, measured honestly. No tutorial copies.*
 
-- 🎓 **M.Tech in Computer Science**, GITAM University (2025) — CGPA **8.14**
-- 💼 **AI/ML Intern at Rubixe** (April–October 2026)
-- 🤖 Focused on **Python, ML, NLP and GenAI/RAG**
-- 📍 Based in **Hyderabad, India**
+### 🔍 System I — RAG-Powered Search Engine
 
----
+[![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=rag-powered-search-engine&bg_color=F4EFE3&title_color=C8102E&text_color=1E2A24&icon_color=F6A83B&border_color=B06A4A)](https://github.com/pegadapallyadithya/rag-powered-search-engine)
 
-## 🛠️ Systems I Built
+Ask questions about a PDF and get answers grounded in the retrieved content — **LangChain + ChromaDB + Ollama/Llama 3, fully local, zero cloud APIs**. Built during my Rubixe internship as an internal proof of concept.
 
-### 🔍 [RAG-Powered Search Engine](https://github.com/pegadapallyadithya/rag-powered-search-engine)
+`Python` · `LangChain` · `ChromaDB` · `Ollama` · `Llama 3` · `Streamlit`
 
-A Retrieval-Augmented Generation (RAG) system for searching PDF documents and generating answers grounded in the retrieved content.
+*Limitation: internal PoC / local demo — not deployed.*
 
-`PyPDF → text chunking → ChromaDB embeddings → retrieval → Llama 3 via Ollama → Streamlit UI`
+### ❓ System II — Quora Question Pairs: Duplicate Detection
 
-- **Stack:** Python · PyPDF · ChromaDB · Ollama · Llama 3 · Streamlit
-- **Limitation:** Internal proof of concept / local demo — **not deployed**.
+[![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=AI-Client-Project-4-Quora-Question-Pairs&bg_color=F4EFE3&title_color=C8102E&text_color=1E2A24&icon_color=F6A83B&border_color=B06A4A)](https://github.com/pegadapallyadithya/AI-Client-Project-4-Quora-Question-Pairs)
 
-### ❓ [Quora Question Pairs — Duplicate Question Detection](https://github.com/pegadapallyadithya/AI-Client-Project-4-Quora-Question-Pairs)
+NLP classifier that predicts whether two Quora questions are duplicates — **404,290 question pairs**, hashing vectoriser + logistic model, grid-search tuned. On an untouched test set of **60,643 pairs: 71.5% accuracy, F1 0.61, ROC-AUC 0.77**.
 
-An NLP system that predicts whether two Quora questions are duplicates, using a hashing vectoriser and a logistic model.
+`Python` · `NLP` · `Scikit-learn` · `GridSearchCV`
 
-`404,290 question pairs → hashing vectoriser → logistic model → duplicate / not duplicate`
+### 📉 System III — No-Churn Telecom
 
-- **Stack:** Python · NLP · Scikit-learn
-- **Test results (60,643 pairs):** **71.5%** accuracy · F1 **0.61** · ROC-AUC **0.77**
-- **Limitation:** Questions with the same meaning expressed in very different words can be difficult for the model to identify as duplicates.
+[![Repo](https://github-readme-stats.vercel.app/api/pin/?username=pegadapallyadithya&repo=ML-Client-Project-No-Churn-Telecom&bg_color=F4EFE3&title_color=C8102E&text_color=1E2A24&icon_color=F6A83B&border_color=B06A4A)](https://github.com/pegadapallyadithya/ML-Client-Project-No-Churn-Telecom)
+
+Telecom churn analysis and prediction: explore churn patterns, tune a classifier, evaluate model performance, and create customer churn risk scores with a churn flag.
+
+`Python` · `Scikit-learn` · `SMOTE` · `GridSearchCV`
 
 ---
 
-## ⚔️ Weapons
+## 🛠️ Weapons of Choice
 
-**Programming & Data**
+![Python](https://img.shields.io/badge/Python-1E2A24?style=for-the-badge&logo=python&logoColor=F6A83B)
+![SQL](https://img.shields.io/badge/SQL-1E2A24?style=for-the-badge&logo=mysql&logoColor=F6A83B)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1E2A24?style=for-the-badge&logo=tensorflow&logoColor=F6A83B)
+![PyTorch](https://img.shields.io/badge/PyTorch-1E2A24?style=for-the-badge&logo=pytorch&logoColor=F6A83B)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1E2A24?style=for-the-badge&logo=scikitlearn&logoColor=F6A83B)
+![LangChain](https://img.shields.io/badge/LangChain-1E2A24?style=for-the-badge&logo=langchain&logoColor=F6A83B)
+![RAG / LLMs](https://img.shields.io/badge/RAG_%2F_LLMs-C8102E?style=for-the-badge&logoColor=F4EFE3)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-1E2A24?style=for-the-badge&logoColor=F6A83B)
+![Ollama](https://img.shields.io/badge/Ollama-1E2A24?style=for-the-badge&logo=ollama&logoColor=F6A83B)
+![Pandas](https://img.shields.io/badge/Pandas-1E2A24?style=for-the-badge&logo=pandas&logoColor=F6A83B)
+![NumPy](https://img.shields.io/badge/NumPy-1E2A24?style=for-the-badge&logo=numpy&logoColor=F6A83B)
+![Streamlit](https://img.shields.io/badge/Streamlit-1E2A24?style=for-the-badge&logo=streamlit&logoColor=F6A83B)
+![Git](https://img.shields.io/badge/Git-1E2A24?style=for-the-badge&logo=git&logoColor=F6A83B)
+![GitHub](https://img.shields.io/badge/GitHub-1E2A24?style=for-the-badge&logo=github&logoColor=F6A83B)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Machine Learning & AI**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0A7EA4?style=for-the-badge)
-
-**GenAI & Tools**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Llama 3](https://img.shields.io/badge/Llama%203-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Also in the toolbox:** NLP · Embeddings · Prompt Engineering · Tableau · Power BI · MongoDB · Matplotlib · Seaborn · Excel
 
 ---
 
-## 📊 Numbers
+## 📊 The Numbers
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=pegadapallyadithya&show_icons=true&hide_border=false&bg_color=F4EFE3&title_color=C8102E&text_color=1E2A24&icon_color=F6A83B&border_color=B06A4A)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pegadapallyadithya&layout=compact&langs_count=8&bg_color=F4EFE3&title_color=C8102E&text_color=1E2A24&icon_color=F6A83B&border_color=B06A4A)
+![Contribution streak](https://streak-stats.demolab.com/?user=pegadapallyadithya&background=F4EFE3&ring=C8102E&fire=F6A83B&currStreakLabel=1E2A24&sideLabels=1E2A24&currStreakNum=1E2A24&sideNums=1E2A24&dates=5A4A3A&border=B06A4A)
 
 | Metric | Value |
-|---|---|
+| --- | --- |
 | 🎓 M.Tech CGPA (GITAM, 2025) | **8.14** |
 | ❓ Quora question pairs | **404,290** |
 | 🧪 Quora test pairs | **60,643** |
@@ -86,29 +86,22 @@ An NLP system that predicts whether two Quora questions are duplicates, using a 
 | 📉 Quora ROC-AUC | **0.77** |
 | 🏅 NASSCOM score | **89 (Gold)** |
 
-<div align="center">
+---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=pegadapallyadithya&show_icons=true&hide_border=true)
+## 🎓 Certifications
 
-</div>
+- 🏅 **NASSCOM FutureSkills Prime** — AI Engineer (Gold, 89)
+- 🏅 **IABAC** — Certified AI Expert
+- 🏅 **IABAC** — Data Science Foundation
 
 ---
 
-## 🏅 Certifications
+## 📫 Let's Build Something
 
-- **NASSCOM** — Gold (89)
-- **IABAC**
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-adithya--ai--engineer--portfolio.vercel.app-C8102E?style=for-the-badge&logoColor=F4EFE3)](https://adithya-ai-engineer-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pegadapally--adithya-1E2A24?style=for-the-badge&logo=linkedin&logoColor=F6A83B)](https://www.linkedin.com/in/pegadapally-adithya-172493252/)
+[![Email](https://img.shields.io/badge/Email-pegadapallyadithya%40gmail.com-1E2A24?style=for-the-badge&logo=gmail&logoColor=F6A83B)](mailto:pegadapallyadithya@gmail.com)
 
----
+### *Local first. Honest always. Every system here runs.*
 
-## 📬 Contact
-
-- 📧 **Email:** [pegadapallyadithya@gmail.com](mailto:pegadapallyadithya@gmail.com)
-- 💻 **GitHub:** [@pegadapallyadithya](https://github.com/pegadapallyadithya)
-- 💼 LinkedIn and portfolio links are available on request.
-
-<div align="center">
-
-*Thanks for stopping by!* ⭐
-
-</div>
+**— Adithya Pegadapally, Hyderabad 🇮🇳**
